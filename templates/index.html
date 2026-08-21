@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block conteudo %}
+    <form action="{{ url_for('cadastro' ) }}">
+        <input type="text" name="nome" placeholder="digite seu nome">
+    </form>
+{% endblock %}
