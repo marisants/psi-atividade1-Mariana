@@ -1,6 +1,11 @@
 {% extends 'base.html' %}
 {% block conteudo %}
-    <form action="{{ url_for('cadastro' ) }}">
-        <input type="text" name="nome" placeholder="digite seu nome">
-    </form>
+    
+{% for livro in livros %}
+    <p>{{livro.titulo}}: {{livro.autor}}, {{livro.ano}}</p>
+    <a href="{{ url_for( 'detalhar', livro_id = livro.id ) }}">detalhar</a>
+    
+{% endfor %}
+
+
 {% endblock %}
