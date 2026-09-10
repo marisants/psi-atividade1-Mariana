@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+    <h1>{{livro.titulo}} ({{livro.genero}})</h1>
+    <h5>Autor: {{livro.autor}}</h5>
+    <h5>Ano: {{livro.ano}}</h5>
+    {% for i in resenhas %}
+        <div class="livro">
+            <p>{{i.texto}}</p>
+        </div>
+    {% endfor %}
+    
+{% endblock %}

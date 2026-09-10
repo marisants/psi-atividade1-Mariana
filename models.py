@@ -1,11 +1,11 @@
 # models.py — Camada Model da aplicação
 # ============================================================
 # ARQUIVO FORNECIDO PELO PROFESSOR — não altere nada aqui.
-# Sua tarefa é USAR estes dados e funções a partir do app.py.
+# Sua tarefa é USAR estes dados e funções a partir dos blueprints.
 #
 # Responsabilidade desta camada (Model):
 #   - Guardar os dados do sistema (listas de dicionários)
-#   - Oferecer funções de busca para o Controller (app.py) usar
+#   - Oferecer funções de busca para os Controllers (routes.py) usar
 
 usuarios = [
     {"id": 1, "nome": "admin", "senha": "1234"},
@@ -45,4 +45,4 @@ def buscar_livros(q=""):
     """Devolve todos os livros; se q for informado, filtra pelo título."""
     if not q:
         return livros
-    return [l for l in livros if q.lower() in l["titulo"].lower()]  
+    return [l for l in livros if q.lower() in l["titulo"].lower()]

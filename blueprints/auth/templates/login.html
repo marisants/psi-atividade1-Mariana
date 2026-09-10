@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+
+    <form action="{{ url_for('catalog.index' ) }}">
+        <input type="text" name="nome" placeholder="digite seu nome">
+        <input type="password" name="senha" placeholder="digite sua senha">
+        <button type="submit">enviar</button>
+    </form>
+{% endblock %}
